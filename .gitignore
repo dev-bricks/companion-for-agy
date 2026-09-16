@@ -45,6 +45,7 @@ uv.lock
 *-LAPTOP*
 *-Mac Studio*
 *.orig
+*.rej
 
 # Sensible Daten
 .env
@@ -90,6 +91,9 @@ htmlcov/
 .tox/
 .turbo/
 .hypothesis/
+.mypy_cache/
+wheelhouse/
+.wheel-smoke/
 
 # Temporäre Dateien & Backups
 *.tmp

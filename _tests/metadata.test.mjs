@@ -14,7 +14,7 @@ describe('repository metadata & manifest parity', () => {
 
     assert.equal(pkg.name, 'companion-for-agy');
     assert.equal(typeof pkg.version, 'string');
-    assert.equal(pkg.version, '2.1.4');
+    assert.equal(pkg.version, '2.1.5');
     assert.match(pkg.version, /^\d+\.\d+\.\d+/);
     assert.equal(pkg.main, 'src/agy-companion.mjs');
     assert.equal(pkg.bin['companion-for-agy'], 'src/agy-companion.mjs');
@@ -130,7 +130,7 @@ describe('repository metadata & manifest parity', () => {
     assert.ok(llms.includes('ellmos-ai'));
     assert.ok(llms.includes('dev-bricks'));
     assert.match(llms, /https:\/\/github\.com\/(dev-bricks|ellmos-ai)\/companion-for-agy/);
-    assert.ok(llms.includes('Last-checked: 2026-09-14'));
+    assert.ok(llms.includes('Last-checked: 2026-09-16'));
     assert.ok(llms.includes('SECURITY.md'));
     assert.ok(llms.includes('THIRD_PARTY_LICENSES.md'));
     assert.ok(llms.includes('MARKETING-LOG.txt'));
@@ -313,8 +313,8 @@ describe('repository metadata & manifest parity', () => {
     const logContent = fs.readFileSync(logPath, 'utf8');
 
     assert.ok(logContent.includes('companion-for-agy'));
-    assert.ok(logContent.includes('2026-09-14'));
-    assert.ok(logContent.includes('2.1.4'));
+    assert.ok(logContent.includes('2026-09-16'));
+    assert.ok(logContent.includes('2.1.5'));
     assert.ok(logContent.includes('Pfad A'));
     assert.ok(logContent.includes('Pfad B'));
     assert.ok(logContent.includes('TARGET PERSONAS'));
@@ -360,11 +360,13 @@ describe('repository metadata & manifest parity', () => {
     assert.equal(manifest.boundaries.network, 'optional');
   });
 
-  it('verifies CHANGELOG.md and CHANGELOG_de.md document releases 2.1.4, 2.1.3 and Pfad upgrades', () => {
+  it('verifies CHANGELOG.md and CHANGELOG_de.md document releases 2.1.5, 2.1.4, 2.1.3 and Pfad upgrades', () => {
     const changelogEn = fs.readFileSync(path.join(REPO_ROOT, 'CHANGELOG.md'), 'utf8');
     const changelogDe = fs.readFileSync(path.join(REPO_ROOT, 'CHANGELOG_de.md'), 'utf8');
 
     for (const cl of [changelogEn, changelogDe]) {
+      assert.ok(cl.includes('[2.1.5]'));
+      assert.ok(cl.includes('2026-09-16'));
       assert.ok(cl.includes('[2.1.4]'));
       assert.ok(cl.includes('2026-09-14'));
       assert.ok(cl.includes('Pfad A'));
@@ -382,7 +384,7 @@ describe('repository metadata & manifest parity', () => {
     const llmsContent = fs.readFileSync(llmsPath, 'utf8');
 
     assert.ok(llmsContent.includes('companion-for-agy'));
-    assert.ok(llmsContent.includes('Last-checked: 2026-09-14'));
+    assert.ok(llmsContent.includes('Last-checked: 2026-09-16'));
     assert.ok(llmsContent.includes('16-point quick navigation'));
     assert.ok(llmsContent.includes('5-way comparative differentiation matrix'));
     assert.ok(llmsContent.includes('INV-LOCAL-01'));
@@ -417,6 +419,21 @@ describe('repository metadata & manifest parity', () => {
     assert.match(staleContent, /actions\/stale@v9/);
   });
 
+  it('verifies GitHub Actions welcome workflow configuration and timeout guardrail', () => {
+    const welcomePath = path.join(REPO_ROOT, '.github', 'workflows', 'welcome.yml');
+    assert.ok(fs.existsSync(welcomePath), 'Missing welcome.yml workflow');
+    const welcomeContent = fs.readFileSync(welcomePath, 'utf8');
+
+    assert.match(welcomeContent, /issues:\s*types:\s*\[opened\]/);
+    assert.match(welcomeContent, /pull_request_target:\s*types:\s*\[opened\]/);
+    assert.match(welcomeContent, /issues:\s*write/);
+    assert.match(welcomeContent, /pull-requests:\s*write/);
+    assert.match(welcomeContent, /timeout-minutes:\s*5/);
+    assert.match(welcomeContent, /concurrency:/);
+    assert.match(welcomeContent, /cancel-in-progress:\s*true/);
+    assert.match(welcomeContent, /actions\/first-interaction@v3/);
+  });
+
   it('verifies multi-host cloud-sync collision protection and canonical locks in .gitignore', () => {
     const gitignorePath = path.join(REPO_ROOT, '.gitignore');
     assert.ok(fs.existsSync(gitignorePath), 'Missing .gitignore');
@@ -433,6 +450,7 @@ describe('repository metadata & manifest parity', () => {
       '*-LAPTOP*',
       '*-Mac Studio*',
       '*.orig',
+      '*.rej',
       'LOCK',
       'LOCK.*',
       '*.lock',
@@ -443,6 +461,9 @@ describe('repository metadata & manifest parity', () => {
       '.tox/',
       '.turbo/',
       '.hypothesis/',
+      '.mypy_cache/',
+      'wheelhouse/',
+      '.wheel-smoke/',
     ];
 
     for (const pat of expectedPatterns) {

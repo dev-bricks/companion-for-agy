@@ -131,6 +131,7 @@ describe('repository hygiene', () => {
       'status-LAPTOP.json',
       'device-Mac Studio.log',
       'patch.orig',
+      'patch.rej',
     ];
 
     for (const syncPath of syncConflictPaths) {
@@ -149,6 +150,9 @@ describe('repository hygiene', () => {
       '.tox/py311',
       '.turbo/cache',
       '.hypothesis/examples',
+      '.mypy_cache/cache.json',
+      'wheelhouse/package.whl',
+      '.wheel-smoke/log.txt',
       'scratch.tmp',
       'backup.bak',
       'editor.swp',

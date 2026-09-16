@@ -2,6 +2,14 @@
 
 ## [Unreleased]
 
+## [2.1.5] - 2026-09-16
+
+### CI Automation, Welcome Workflow & Multi-Host Hygiene (Pfad A)
+- Added GitHub Actions welcome workflow (`.github/workflows/welcome.yml`) for first-time contributors using `actions/first-interaction@v3` with a 5-minute timeout guardrail and concurrency isolation.
+- Hardened `.gitignore` with patch rejection artifacts (`*.rej`), typecheck caches (`.mypy_cache/`), and wheel artifact staging directories (`wheelhouse/`, `.wheel-smoke/`).
+- Bumped package version to `2.1.5` in `package.json` and `package-lock.json`, and synchronized `MARKETING-LOG.txt` and `llms.txt` (`Last-checked: 2026-09-16`).
+- Expanded automated contract test suites in `_tests/repository-hygiene.test.mjs` and `_tests/metadata.test.mjs` verifying welcome workflow guardrails, expanded gitignore patterns, and version `2.1.5` parity.
+
 ## [2.1.4] - 2026-09-14
 
 ### CI Hardening, Multi-Host Sync Defense, Lifecycle Automation & Version Parity (Pfad A)
