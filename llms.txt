@@ -50,14 +50,14 @@ companion-for-agy [options] "prompt"
 - [MethodenAnalyser](https://github.com/dev-bricks/MethodenAnalyser): Psychological test methodology and psychometrics engine.
 - [CareCenter-for-Codex](https://github.com/dev-bricks/CareCenter-for-Codex): Client care documentation & clinical process assistant.
 - [automation-master](https://github.com/dev-bricks/automation-master): Workflow automation engine & multi-agent scheduler.
-- [ellmos-filecommander-mcp](https://github.com/ellmos-ai/ellmos-filecommander-mcp): Filesystem and process orchestration MCP server.
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp): Code analysis and AST processing MCP server.
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp): MCP stack control plane & tool discovery.
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp): Multi-agent bridge & message coordination MCP server.
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp): n8n workflow management & execution MCP server.
-- [skills](https://github.com/ellmos-ai/skills): Autonomous agent skills & execution library.
-- [sqlite-transit-sync](https://github.com/ellmos-ai/sqlite-transit-sync): Resilient SQLite database transit, schema migration & synchronization.
-- [workflowhooker](https://github.com/ellmos-ai/workflowhooker): Git and filesystem event hook dispatcher for multi-agent workflows.
+- [ellmos-filecommander-mcp](https://github.com/open201miles/filecommander-mcp): Filesystem and process orchestration MCP server.
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp): Code analysis and AST processing MCP server.
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp): MCP stack control plane & tool discovery.
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp): Multi-agent bridge & message coordination MCP server.
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp): n8n workflow management & execution MCP server.
+- [skills](https://github.com/open201miles/skills): Autonomous agent skills & execution library.
+- [sqlite-transit-sync](https://github.com/open201miles/sqlite-transit-sync): Resilient SQLite database transit, schema migration & synchronization.
+- [workflowhooker](https://github.com/open201miles/workflowhooker): Git and filesystem event hook dispatcher for multi-agent workflows.
 - [system-auditor](https://github.com/dev-bricks/system-auditor): Host health, conflict detection & environment compliance auditor.
 - [open-bricks](https://github.com/open-bricks): Umbrella ecosystem for modular open-source software bricks.
 

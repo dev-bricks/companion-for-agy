@@ -407,14 +407,14 @@ The following 5-way comparative matrix benchmarks `companion-for-agy` against al
 | **CodeBox** | `dev-bricks` | Isolated code execution sandbox & script runner | [GitHub](https://github.com/dev-bricks/CodeBox) |
 | **CareCenter-for-Codex** | `dev-bricks` | Client care documentation & clinical process assistant | [GitHub](https://github.com/dev-bricks/CareCenter-for-Codex) |
 | **automation-master** | `dev-bricks` | Workflow automation engine & multi-agent scheduler | [GitHub](https://github.com/dev-bricks/automation-master) |
-| **ellmos-filecommander-mcp** | `ellmos-ai` | Filesystem, shell & process orchestration MCP server | [GitHub](https://github.com/ellmos-ai/ellmos-filecommander-mcp) |
-| **ellmos-codecommander-mcp** | `ellmos-ai` | Code analysis, refactoring & AST processing MCP server | [GitHub](https://github.com/ellmos-ai/ellmos-codecommander-mcp) |
-| **ellmos-controlcenter-mcp** | `ellmos-ai` | MCP stack control plane, bundle routing & permission audit | [GitHub](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) |
-| **ellmos-clatcher-mcp** | `ellmos-ai` | Multi-agent communication bridge & cross-process clipboard | [GitHub](https://github.com/ellmos-ai/ellmos-clatcher-mcp) |
-| **n8n-manager-mcp** | `ellmos-ai` | n8n workflow management, backup & activation MCP server | [GitHub](https://github.com/ellmos-ai/n8n-manager-mcp) |
-| **skills** | `ellmos-ai` | Autonomous agent skills & execution library | [GitHub](https://github.com/ellmos-ai/skills) |
-| **sqlite-transit-sync** | `ellmos-ai` | Resilient SQLite database transit, schema migration & synchronization | [GitHub](https://github.com/ellmos-ai/sqlite-transit-sync) |
-| **workflowhooker** | `ellmos-ai` | Git and filesystem event hook dispatcher for multi-agent workflows | [GitHub](https://github.com/ellmos-ai/workflowhooker) |
+| **ellmos-filecommander-mcp** | `ellmos-ai` | Filesystem, shell & process orchestration MCP server | [GitHub](https://github.com/open201miles/filecommander-mcp) |
+| **ellmos-codecommander-mcp** | `ellmos-ai` | Code analysis, refactoring & AST processing MCP server | [GitHub](https://github.com/open201miles/codecommander-mcp) |
+| **ellmos-controlcenter-mcp** | `ellmos-ai` | MCP stack control plane, bundle routing & permission audit | [GitHub](https://github.com/open201miles/controlcenter-mcp) |
+| **ellmos-clatcher-mcp** | `ellmos-ai` | Multi-agent communication bridge & cross-process clipboard | [GitHub](https://github.com/open201miles/clatcher-mcp) |
+| **n8n-manager-mcp** | `ellmos-ai` | n8n workflow management, backup & activation MCP server | [GitHub](https://github.com/open201miles/n8n-manager-mcp) |
+| **skills** | `ellmos-ai` | Autonomous agent skills & execution library | [GitHub](https://github.com/open201miles/skills) |
+| **sqlite-transit-sync** | `ellmos-ai` | Resilient SQLite database transit, schema migration & synchronization | [GitHub](https://github.com/open201miles/sqlite-transit-sync) |
+| **workflowhooker** | `ellmos-ai` | Git and filesystem event hook dispatcher for multi-agent workflows | [GitHub](https://github.com/open201miles/workflowhooker) |
 | **system-auditor** | `dev-bricks` | Host health, conflict detection & environment compliance auditor | [GitHub](https://github.com/dev-bricks/system-auditor) |
 | **open-bricks** | `open-bricks` | Umbrella catalog for modular open-source software bricks | [GitHub](https://github.com/open-bricks) |
 
